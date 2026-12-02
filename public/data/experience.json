@@ -15,7 +15,7 @@
     "role": "Software Engineer, Cloud & Backend Services",
     "company": "MZO Creative",
     "startDate": "2025-12",
-    "description": "Developed cloud and backend services for Camp Wish You Well, a Unity visual novel serving 16,000+ monthly active users. Migrated backend infrastructure from Firebase to Unity Cloud Platform, reducing costs by 8.3% and accelerating development by 15%. Architected cross-platform authentication and account linking with Sign in with Apple and Android Credential Manager, reducing operational costs by 29.4%. Built secure cloud data storage, Unity IAP and Economy integrations supporting $13,000+ in transactions, and a remotely managed product catalog that enables content updates without requiring client redeployments.",
+    "description": "Developed cloud and backend services for Camp Wish You Well, a Unity visual novel serving 16,000+ monthly active users. Handled backend infrastructure migration, reducing costs by 8.3% and accelerating development by 15% with 0% downtime. Architected cross-platform authentication and account linking with Sign in with Apple and Android Credential Manager, reducing operational costs by 29.4%. Built secure cloud data storage, Unity IAP and Economy integrations supporting $13,000+ in transactions, and a remotely managed product catalog that enables content updates without requiring client redeployments.",
     "technologies": [
       "C#",
       "Unity",

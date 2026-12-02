@@ -99,7 +99,7 @@ export default async function ExperiencePage() {
 
       <div className="mt-12">
         <Link
-          href="/resume/Fall%202026%20Resume.pdf"
+          href="/resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block border border-hairline rounded-sm px-4 py-2 text-sm transition-colors duration-150 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-current hover:text-foreground"
